@@ -4,12 +4,6 @@ This repository contains the shared work developed by the complete team, includi
 
 As the course progresses and the team is divided into development subteams, the corresponding technology-specific repositories will be linked from this wiki.
 
-**Course:** ISIS-3510 – Mobile Application Development  
-**University:** Universidad de los Andes  
-**Semester:** 2026-2  
-**Team:** [Team Name / 16]
-**Section 1**
-
 ---
 
 ## Quick Navigation
