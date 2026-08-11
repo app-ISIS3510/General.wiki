@@ -8,6 +8,7 @@ As the course progresses and the team is divided into development subteams, the 
 **University:** Universidad de los Andes  
 **Semester:** 2026-2  
 **Team:** [Team Name / 16]
+
 **Section 1**
 
 ---
