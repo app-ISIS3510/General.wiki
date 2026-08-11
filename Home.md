@@ -10,7 +10,7 @@ As the course progresses and the team is divided into development subteams, the 
 
 ### Project Information
 
-- [Project Overview](...)
+- [Project Overview](https://github.com/app-ISIS3510/General/wiki/1.-Project-overview)
 - [Team](...)
 
 ### Sprint 1 – Solution Context and Design
