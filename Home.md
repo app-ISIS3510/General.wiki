@@ -15,11 +15,11 @@ As the course progresses and the team is divided into development subteams, the 
 
 ### Sprint 1 – Solution Context and Design
 
-- [Sprint 1 Overview](...)
-- [MS1 – App Selection](...)
-- [MS2 – User Research & Ideation](...)
-- [MS3 – TBD](...)
-- [MS4 – TBD](...)
+- [Sprint 1 Overview](https://github.com/app-ISIS3510/General/wiki/3.-Sprint-1)
+- [MS1 – App Selection](https://github.com/app-ISIS3510/General/wiki/3.1-MS1-‐-App-Selection)
+- [MS2 – User Research & Ideation](https://github.com/app-ISIS3510/General/wiki/3.2-MS2-‐-User-Research-and-Ideation)
+- [MS3 – TBD]()
+- [MS4 – TBD]()
 
 ---
 
@@ -27,9 +27,8 @@ As the course progresses and the team is divided into development subteams, the 
 
 Starting from the development stage of the project, each subteam will work in its corresponding technology-specific repository.
 
-| Sprint | Technology | Repository |
+| Sprint 2 | Sprint 3 | Sprint 4 |
 |---|---|---|
-| TBD | TBD | TBD |
-| TBD | TBD | TBD |
-| TBD | TBD | TBD |
+| [Dart (Flutter)]() | [Dart (Flutter)]() | [Dart (Flutter)]() |
+| [Kotlin (android)]() | [Kotlin (android)]() | [Kotlin (android)]() |
 
