@@ -18,7 +18,7 @@ As the course progresses and the team is divided into development subteams, the 
 - [Sprint 1 Overview](https://github.com/app-ISIS3510/General/wiki/3.-Sprint-1)
 - [MS1 – App Selection](https://github.com/app-ISIS3510/General/wiki/3.1-MS1-‐-App-Selection)
 - [MS2 – User Research & Ideation](https://github.com/app-ISIS3510/General/wiki/3.2-MS2-‐-User-Research-and-Ideation)
-- [MS3 – TBD]()
+- [MS3 – Defining a Solution](https://github.com/app-ISIS3510/General/wiki/3.3-MS3-‐-Defining-a-solution)
 - [MS4 – TBD]()
 
 ---
