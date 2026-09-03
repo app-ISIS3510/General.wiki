@@ -20,6 +20,7 @@ As the course progresses and the team is divided into development subteams, the 
 - [MS2 – User Research & Ideation](https://github.com/app-ISIS3510/General/wiki/3.2-MS2-‐-User-Research-and-Ideation)
 - [MS3 – Defining a Solution](https://github.com/app-ISIS3510/General/wiki/3.3-MS3-‐-Defining-a-solution)
 - [MS4 – Integrating Analytics](https://github.com/app-ISIS3510/General/wiki/3.4-MS4-‐-Integrating-Analytics)
+- [Deliverable](https://github.com/app-ISIS3510/General/wiki/3.5-Sprint-1-‐Deliverable)
 
 ---
 
