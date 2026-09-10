@@ -24,7 +24,7 @@ As the course progresses and the team is divided into development subteams, the 
 
 ### Sprint 2 – App Implementation
 
-- [Sprint 2 Overview]()
+- [Sprint 2 Overview](https://github.com/app-ISIS3510/General/wiki/4.-Sprint-2)
 - [MS6 – High Fidelity Prototype]()
 
 ---
