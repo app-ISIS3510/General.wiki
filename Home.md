@@ -22,6 +22,11 @@ As the course progresses and the team is divided into development subteams, the 
 - [MS4 – Integrating Analytics](https://github.com/app-ISIS3510/General/wiki/3.4-MS4-‐-Integrating-Analytics)
 - [Deliverable](https://github.com/app-ISIS3510/General/wiki/3.5-Sprint-1-‐Deliverable)
 
+### Sprint 2 – App Implementation
+
+- [Sprint 2 Overview]()
+- [MS6 – High Fidelity Prototype]()
+
 ---
 
 ## Development Repositories
