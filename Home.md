@@ -1,6 +1,6 @@
 Welcome to the main repository of our Mobile Application Development project.
 
-This repository contains the shared work developed by the complete team, including the research, analysis, design artifacts, and documentation produced during Sprint 1.
+This repository contains the shared work developed by the complete team, including the research, analysis, design artifacts, and documentation produced during the Sprints.
 
 As the course progresses and the team is divided into development subteams, the corresponding technology-specific repositories will be linked from this wiki.
 
@@ -27,7 +27,7 @@ As the course progresses and the team is divided into development subteams, the 
 - [Sprint 2 Overview](https://github.com/app-ISIS3510/General/wiki/4.-Sprint-2)
 - [MS6 – High Fidelity Prototype](https://github.com/app-ISIS3510/General/wiki/4.1-MS6-‐-High-Fidelity-Prototype)
 - [MS7 - Native Prototype](https://github.com/app-ISIS3510/General/wiki/4.2-MS7)
-- [Deliverable]()
+- [Deliverable](https://github.com/app-ISIS3510/General/wiki/4.3-Sprint-2-‐-Deliverable)
 
 ---
 
@@ -35,8 +35,7 @@ As the course progresses and the team is divided into development subteams, the 
 
 Starting from the development stage of the project, each subteam will work in its corresponding technology-specific repository.
 
-| Sprint 2 | Sprint 3 | Sprint 4 |
+| Dart (Flutter) | Kotlin (Android) | Backend |
 |---|---|---|
-| [Dart (Flutter)]() | [Dart (Flutter)]() | [Dart (Flutter)]() |
-| [Kotlin (android)]() | [Kotlin (android)]() | [Kotlin (android)]() |
+| [Access]() | [Access]()| [Access]() |
 
