@@ -29,6 +29,10 @@ As the course progresses and the team is divided into development subteams, the 
 - [MS7 - Native Prototype](https://github.com/app-ISIS3510/General/wiki/4.2-MS7)
 - [Deliverable](https://github.com/app-ISIS3510/General/wiki/4.3-Sprint-2-‐-Deliverable)
 
+### Sprint 3
+
+- [Deliverable](https://github.com/app-ISIS3510/General/wiki/5.-Sprint-3-‐-Deliverable)
+
 ---
 
 ## Development Repositories
