@@ -33,6 +33,10 @@ As the course progresses and the team is divided into development subteams, the 
 
 - [Deliverable](https://github.com/app-ISIS3510/General/wiki/5.-Sprint-3-‐-Deliverable)
 
+### Sprint 4
+
+- [Deliverable](https://github.com/app-ISIS3510/General/wiki/6.-Sprint-4-‐-Deliverable)
+
 ---
 
 ## Development Repositories
